@@ -1,0 +1,286 @@
+{
+  "note": "SYNTHETIC lab data. Indicators come from emails judged phishing or suspicious. URLs, domains, IPs and addresses are defanged.",
+  "count": 35,
+  "iocs": [
+    {
+      "type": "domain",
+      "indicator": "micros0ft-365[.]test",
+      "source_email": "01_phish_credential_harvest",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "security-noreply[@]micros0ft-365[.]test",
+      "source_email": "01_phish_credential_harvest",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From address"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://login[.]micros0ft-365[.]test/verify?user=jordan.lee%40example.com",
+      "source_email": "01_phish_credential_harvest",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "domain",
+      "indicator": "login[.]micros0ft-365[.]test",
+      "source_email": "01_phish_credential_harvest",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link host"
+    },
+    {
+      "type": "domain",
+      "indicator": "northgate-supplies[.]test",
+      "source_email": "02_phish_invoice_html_attachment",
+      "verdict": "phishing",
+      "risk_score": 84,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "accounts[@]northgate-supplies[.]test",
+      "source_email": "02_phish_invoice_html_attachment",
+      "verdict": "phishing",
+      "risk_score": 84,
+      "context": "From address"
+    },
+    {
+      "type": "email",
+      "indicator": "payments[.]team[@]freemail[.]test",
+      "source_email": "02_phish_invoice_html_attachment",
+      "verdict": "phishing",
+      "risk_score": 84,
+      "context": "Reply-To address"
+    },
+    {
+      "type": "sha256",
+      "indicator": "cf5995a48483da1c9366018060a103be151a4f0e7b1d3389797785a46fb380eb",
+      "source_email": "02_phish_invoice_html_attachment",
+      "verdict": "phishing",
+      "risk_score": 84,
+      "context": "attachment Invoice_INV-20481.pdf.html"
+    },
+    {
+      "type": "filename",
+      "indicator": "Invoice_INV-20481.pdf.html",
+      "source_email": "02_phish_invoice_html_attachment",
+      "verdict": "phishing",
+      "risk_score": 84,
+      "context": "attachment name"
+    },
+    {
+      "type": "domain",
+      "indicator": "mailbox-relay[.]test",
+      "source_email": "03_phish_bec_ceo_fraud",
+      "verdict": "phishing",
+      "risk_score": 70,
+      "context": "Reply-To domain"
+    },
+    {
+      "type": "email",
+      "indicator": "dana[.]whitfield[.]ceo[@]freemail[.]test",
+      "source_email": "03_phish_bec_ceo_fraud",
+      "verdict": "phishing",
+      "risk_score": 70,
+      "context": "From address"
+    },
+    {
+      "type": "email",
+      "indicator": "dwhitfield[.]office[@]mailbox-relay[.]test",
+      "source_email": "03_phish_bec_ceo_fraud",
+      "verdict": "phishing",
+      "risk_score": 70,
+      "context": "Reply-To address"
+    },
+    {
+      "type": "domain",
+      "indicator": "examp1e-hr[.]test",
+      "source_email": "04_phish_lookalike_domain",
+      "verdict": "phishing",
+      "risk_score": 89,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "payroll[@]examp1e-hr[.]test",
+      "source_email": "04_phish_lookalike_domain",
+      "verdict": "phishing",
+      "risk_score": 89,
+      "context": "From address"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://benefits[.]examp1e-hr[.]test/login",
+      "source_email": "04_phish_lookalike_domain",
+      "verdict": "phishing",
+      "risk_score": 89,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "domain",
+      "indicator": "benefits[.]examp1e-hr[.]test",
+      "source_email": "04_phish_lookalike_domain",
+      "verdict": "phishing",
+      "risk_score": 89,
+      "context": "link host"
+    },
+    {
+      "type": "domain",
+      "indicator": "bluepeak-logistics[.]test",
+      "source_email": "05_phish_invoice_macro_vendor_compromise",
+      "verdict": "suspicious",
+      "risk_score": 33,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "billing[@]bluepeak-logistics[.]test",
+      "source_email": "05_phish_invoice_macro_vendor_compromise",
+      "verdict": "suspicious",
+      "risk_score": 33,
+      "context": "From address"
+    },
+    {
+      "type": "sha256",
+      "indicator": "00be8d73e6d0ab8cd714a09db763abb4bd84cba9782b9c7f8f3f6f05b9f03abf",
+      "source_email": "05_phish_invoice_macro_vendor_compromise",
+      "verdict": "suspicious",
+      "risk_score": 33,
+      "context": "attachment Remittance_Advice_Dec.docm"
+    },
+    {
+      "type": "filename",
+      "indicator": "Remittance_Advice_Dec.docm",
+      "source_email": "05_phish_invoice_macro_vendor_compromise",
+      "verdict": "suspicious",
+      "risk_score": 33,
+      "context": "attachment name"
+    },
+    {
+      "type": "domain",
+      "indicator": "xn--pple-support-w9j[.]test",
+      "source_email": "06_phish_idn_homoglyph",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "noreply[@]xn--pple-support-w9j[.]test",
+      "source_email": "06_phish_idn_homoglyph",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From address"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://xn--pple-support-w9j[.]test/appleid/unlock",
+      "source_email": "06_phish_idn_homoglyph",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "domain",
+      "indicator": "dhl-parcel-notify[.]test",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From domain"
+    },
+    {
+      "type": "domain",
+      "indicator": "mailer-77[.]invalid",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "Return-Path domain"
+    },
+    {
+      "type": "email",
+      "indicator": "tracking[@]dhl-parcel-notify[.]test",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "From address"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://203[.]0[.]113[.]45/track?id=88231",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "ip",
+      "indicator": "203[.]0[.]113[.]45",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link points at an IP"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://shrt[.]test/Xa91",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "ip",
+      "indicator": "shrt[.]test",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link points at an IP"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://express-track[.]test[@]203[.]0[.]113[.]45/help",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (text)"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://203[.]0[.]113[.]45/p.gif",
+      "source_email": "07_phish_parcel_ip_shortener",
+      "verdict": "phishing",
+      "risk_score": 100,
+      "context": "link in body (html-img)"
+    },
+    {
+      "type": "domain",
+      "indicator": "deals-mail[.]test",
+      "source_email": "11_borderline_promo_shortener",
+      "verdict": "suspicious",
+      "risk_score": 43,
+      "context": "From domain"
+    },
+    {
+      "type": "email",
+      "indicator": "promo[@]deals-mail[.]test",
+      "source_email": "11_borderline_promo_shortener",
+      "verdict": "suspicious",
+      "risk_score": 43,
+      "context": "From address"
+    },
+    {
+      "type": "url",
+      "indicator": "hxxp://shrt[.]test/R7q2",
+      "source_email": "11_borderline_promo_shortener",
+      "verdict": "suspicious",
+      "risk_score": 43,
+      "context": "link in body (text)"
+    }
+  ]
+}

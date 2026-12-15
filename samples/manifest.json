@@ -1,0 +1,80 @@
+{
+  "01_phish_credential_harvest.eml": {
+    "scenario": "Credential harvest (fake Microsoft 365 password expiry)",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "02_phish_invoice_html_attachment.eml": {
+    "scenario": "Invoice lure with an HTML attachment that is a fake login page",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "03_phish_bec_ceo_fraud.eml": {
+    "scenario": "CEO fraud / BEC from a free mail account",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "04_phish_lookalike_domain.eml": {
+    "scenario": "Lookalike domain of my own organisation (examp1e-hr.test) with passing authentication",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "05_phish_invoice_macro_vendor_compromise.eml": {
+    "scenario": "Macro document from a taken-over vendor mailbox, authentication passes",
+    "ground_truth": "phishing",
+    "expected_verdict": "suspicious",
+    "note": "A real vendor mailbox that an attacker has taken over. Authentication passes, so only the content gives it away."
+  },
+  "06_phish_idn_homoglyph.eml": {
+    "scenario": "IDN homoglyph domain (Cyrillic a) pretending to be Apple ID",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "07_phish_parcel_ip_shortener.eml": {
+    "scenario": "Parcel notice with raw-IP link, shortener, user@host trick and a forged Authentication-Results header",
+    "ground_truth": "phishing",
+    "expected_verdict": "phishing",
+    "note": ""
+  },
+  "08_legit_internal_meeting.eml": {
+    "scenario": "Normal internal meeting mail",
+    "ground_truth": "legit",
+    "expected_verdict": "likely legit",
+    "note": ""
+  },
+  "09_legit_newsletter_esp.eml": {
+    "scenario": "Newsletter sent through a mailing service (third-party Return-Path, aligned DKIM)",
+    "ground_truth": "legit",
+    "expected_verdict": "likely legit",
+    "note": ""
+  },
+  "10_legit_receipt_pdf.eml": {
+    "scenario": "Receipt with a PDF attachment",
+    "ground_truth": "legit",
+    "expected_verdict": "likely legit",
+    "note": ""
+  },
+  "11_borderline_promo_shortener.eml": {
+    "scenario": "Pushy marketing mail: not an attack, but worth a human look",
+    "ground_truth": "benign-marketing",
+    "expected_verdict": "suspicious",
+    "note": ""
+  },
+  "12_dkim_signed_ok.eml": {
+    "scenario": "Internal payment confirmation, self-signed with DKIM (key generated for the demo)",
+    "ground_truth": "legit",
+    "expected_verdict": "likely legit",
+    "note": "Lives in samples/dkim/"
+  },
+  "13_dkim_body_tampered.eml": {
+    "scenario": "Same message with the bank details changed AFTER signing: DKIM must fail",
+    "ground_truth": "phishing",
+    "expected_verdict": "suspicious",
+    "note": "Lives in samples/dkim/"
+  }
+}

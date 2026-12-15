@@ -1,0 +1,4 @@
+{
+  "status": "skipped: this network answers A lookups but not TXT lookups (canary gmail.com had no SPF record), so results would be wrong",
+  "domains": {}
+}

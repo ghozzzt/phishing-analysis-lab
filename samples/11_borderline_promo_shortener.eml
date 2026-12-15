@@ -1,0 +1,41 @@
+Return-Path: <promo@deals-mail.test>
+Received: from bulk.deals-mail.test ([203.0.113.200]) by mx.example.com with
+ ESMTPS id lab0001; Sat, 12 Dec 2026 12:02:05 -0500
+Authentication-Results: mx.example.com; spf=softfail (domain of transitioning
+ promo@deals-mail.test does not designate 203.0.113.200 as permitted sender)
+ smtp.mailfrom=deals-mail.test; dkim=none (no signature); dmarc=none (p=NONE)
+ header.from=deals-mail.test
+From: "Deals Weekly" <promo@deals-mail.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Your reward expires today!!
+Date: Sat, 12 Dec 2026 12:02:00 +0000
+Message-ID: <p8821@deals-mail.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+You've been selected! Claim your reward now, it expires today.
+
+http://shrt.test/R7q2
+
+Deals Weekly
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>You've been selected! <b>Claim your reward now</b>, it expires=
+ today.</p>
+<p><a href=3D"http://shrt.test/R7q2">Claim reward</a></p><p><small>[SYNTHETIC=
+ SAMPLE for a security-training lab. Not a real message. No real person, comp=
+any or site.]</small></p></body></html>
+
+--=_synthetic_sample_1--

@@ -1,0 +1,53 @@
+Return-Path: <billing@bluepeak-logistics.test>
+Received: from smtp.bluepeak-logistics.test ([192.0.2.201]) by mx.example.com
+ with ESMTPS id lab0002; Wed, 09 Dec 2026 11:20:03 -0500
+Received: from mail.bluepeak-logistics.test ([192.0.2.201]) by
+ smtp.bluepeak-logistics.test with ESMTPS id lab0001; Wed, 09 Dec 2026
+ 16:20:00 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of
+ billing@bluepeak-logistics.test designates 192.0.2.201 as permitted sender)
+ smtp.mailfrom=bluepeak-logistics.test; dkim=pass
+ header.d=bluepeak-logistics.test header.s=bp2026; dmarc=pass (p=REJECT)
+ header.from=bluepeak-logistics.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=bluepeak-logistics.test; s=bp2026; h=from:to:subject:date;
+ bh=U1lOVEhFVElDLVNBTVBMRS1ISUdI; b=U1lOVEhFVElDLVNBTVBMRS1TSUc=
+From: "Maya Okafor" <billing@bluepeak-logistics.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Remittance advice for December
+Date: Wed, 09 Dec 2026 11:20:00 +0000
+Message-ID: <3d0f77@bluepeak-logistics.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Please see the attached remittance advice for our latest purchase order. Open=
+ the attached document and enable content to view the full payment schedule.
+
+Thanks,
+Maya
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Remittance_Advice_Dec.docm"
+MIME-Version: 1.0
+
+UEsDBBQAAAAAAAAAgV0BgsR3ZAAAAGQAAAAUAAAAU1lOVEhFVElDX1NBTVBMRS50eHRbU1lOVEhF
+VElDIFNBTVBMRSBmb3IgYSBzZWN1cml0eS10cmFpbmluZyBsYWIuIE5vdCBhIHJlYWwgbWVzc2Fn
+ZS4gTm8gcmVhbCBwZXJzb24sIGNvbXBhbnkgb3Igc2l0ZS5dUEsDBBQAAAAAAAAAgV3HHBc8CAAA
+AAgAAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbDxUeXBlcy8+UEsBAhQDFAAAAAAAAACBXQGCxHdk
+AAAAZAAAABQAAAAAAAAAAAAAAIABAAAAAFNZTlRIRVRJQ19TQU1QTEUudHh0UEsBAhQDFAAAAAAA
+AACBXcccFzwIAAAACAAAABMAAAAAAAAAAAAAAIABlgAAAFtDb250ZW50X1R5cGVzXS54bWxQSwUG
+AAAAAAIAAgCDAAAAzwAAAAAA
+
+--=_synthetic_sample_1--

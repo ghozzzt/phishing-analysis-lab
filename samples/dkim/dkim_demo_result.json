@@ -1,0 +1,16 @@
+{
+  "selector": "lab2026",
+  "domain": "example.com",
+  "key_bits": 2048,
+  "results": {
+    "12_dkim_signed_ok": {
+      "status": "pass",
+      "detail": "signature verified"
+    },
+    "13_dkim_body_tampered": {
+      "status": "fail",
+      "detail": "signature did not verify with the public key (body or signed headers were changed)"
+    }
+  },
+  "note": "Throwaway key generated on the box. The private key was discarded and is not in this repo."
+}

@@ -1,0 +1,53 @@
+Return-Path: <bounce@mailer-77.invalid>
+Received: from relay2.mailer-77.invalid ([192.0.2.151]) by mx.example.com with
+ ESMTPS id lab0003; Fri, 11 Dec 2026 16:41:03 -0500
+Received: from edge.mailer-77.invalid ([192.0.2.150]) by
+ relay2.mailer-77.invalid with ESMTPS id lab0002; Fri, 11 Dec 2026 20:55:00
+ +0000
+Received: from bulk-3.mailer-77.invalid ([192.0.2.150]) by
+ edge.mailer-77.invalid with ESMTPS id lab0001; Fri, 11 Dec 2026 21:40:00
+ +0000
+Authentication-Results:
+ mx.mailer-77.invalid; dmarc=pass header.from=dhl-parcel-notify.test
+Authentication-Results: mx.example.com; spf=fail (domain of
+ bounce@mailer-77.invalid does not designate 192.0.2.151 as permitted sender)
+ smtp.mailfrom=mailer-77.invalid; dkim=none (no signature); dmarc=fail
+ (p=NONE) header.from=dhl-parcel-notify.test
+From: "DHL Express" <tracking@dhl-parcel-notify.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Parcel on hold - confirm delivery address
+Date: Fri, 11 Dec 2026 21:40:00 +0000
+Message-ID: <99aa@mailer-77.invalid>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your parcel is on hold because the address is incomplete. Confirm your delive=
+ry address within 24 hours or it will be returned.
+
+Track your parcel: http://203.0.113.45/track?id=3D88231
+Alternate link: http://shrt.test/Xa91
+Support: http://express-track.test@203.0.113.45/help
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your parcel is on hold because the address is incomplete. Conf=
+irm your delivery address <b>within 24 hours</b> or it will be returned.</p>
+<p><a href=3D"http://203.0.113.45/track?id=3D88231">Track your parcel</a></p>=
+<p><a href=3D"http://shrt.test/Xa91">Confirm address</a></p>
+<p><a href=3D"http://express-track.test@203.0.113.45/help">Support</a></p><im=
+g src=3D"http://203.0.113.45/p.gif" width=3D"1" height=3D"1"><p><small>[SYNTH=
+ETIC SAMPLE for a security-training lab. Not a real message. No real person, =
+company or site.]</small></p></body></html>
+
+--=_synthetic_sample_1--

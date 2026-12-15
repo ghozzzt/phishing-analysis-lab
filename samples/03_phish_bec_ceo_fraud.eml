@@ -1,0 +1,39 @@
+Return-Path: <dana.whitfield.ceo@freemail.test>
+Received: from mta.freemail.test ([192.0.2.15]) by mx.example.com with ESMTPS
+ id lab0002; Mon, 07 Dec 2026 10:15:32 -0500
+Received: from webmail.freemail.test ([192.0.2.88]) by mta.freemail.test with
+ ESMTPS id lab0001; Mon, 07 Dec 2026 15:15:29 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of
+ dana.whitfield.ceo@freemail.test designates 192.0.2.15 as permitted sender)
+ smtp.mailfrom=freemail.test; dkim=pass header.d=freemail.test
+ header.s=fm2026; dmarc=pass (p=NONE) header.from=freemail.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=freemail.test;
+ s=fm2026; h=from:to:subject:date; bh=U1lOVEhFVElDLVNBTVBMRS1ISUdI;
+ b=U1lOVEhFVElDLVNBTVBMRS1TSUc=
+From: "Dana Whitfield" <dana.whitfield.ceo@freemail.test>
+To: Jordan Lee <jordan.lee@example.com>
+Reply-To: dwhitfield.office@mailbox-relay.test
+Subject: Quick favour - are you available?
+Date: Mon, 07 Dec 2026 10:15:30 +0000
+Message-ID: <c4a9e0@freemail.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Jordan,
+
+Are you at your desk? I'm in a meeting and can't take calls. I need you to ha=
+ndle a quick favour for me, urgently and keep this confidential for now.
+
+I need to process a payment to a new vendor today. I'll send the bank details=
+ once you confirm you're available. Buy 5 gift cards of $200 each if the wire=
+ transfer can't go through in time.
+
+Reply only here.
+
+Dana Whitfield
+CEO
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]

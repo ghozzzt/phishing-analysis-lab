@@ -1,0 +1,51 @@
+Return-Path: <payroll@examp1e-hr.test>
+Received: from relay.examp1e-hr.test ([203.0.113.120]) by mx.example.com with
+ ESMTPS id lab0002; Tue, 08 Dec 2026 09:05:02 -0500
+Received: from mail.examp1e-hr.test ([203.0.113.120]) by relay.examp1e-hr.test
+ with ESMTPS id lab0001; Tue, 08 Dec 2026 14:04:50 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of
+ payroll@examp1e-hr.test designates 203.0.113.120 as permitted sender)
+ smtp.mailfrom=examp1e-hr.test; dkim=pass header.d=examp1e-hr.test
+ header.s=s1; dmarc=pass (p=NONE) header.from=examp1e-hr.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=examp1e-hr.test; s=s1;
+ h=from:to:subject:date; bh=U1lOVEhFVElDLVNBTVBMRS1ISUdI;
+ b=U1lOVEhFVElDLVNBTVBMRS1TSUc=
+From: "HR Payroll" <payroll@examp1e-hr.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Action required: confirm your direct deposit details today
+Date: Tue, 08 Dec 2026 09:05:00 +0000
+Message-ID: <e5512b@examp1e-hr.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Payroll is moving to a new portal. Please confirm your direct deposit details=
+ today or your next paycheck may be delayed.
+
+Open the portal: http://benefits.examp1e-hr.test/login
+
+HR Payroll, Example Corp
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello,</p><p>Payroll is moving to a new portal. Please <b>conf=
+irm your direct deposit details today</b> or your next paycheck may be delaye=
+d.</p>
+<p><a href=3D"http://benefits.examp1e-hr.test/login">https://hr.example.com/b=
+enefits</a></p><p>HR Payroll, Example Corp</p><p><small>[SYNTHETIC SAMPLE for=
+ a security-training lab. Not a real message. No real person, company or site=
+.]</small></p></body></html>
+
+--=_synthetic_sample_1--

@@ -1,0 +1,29 @@
+Return-Path: <priya.raman@example.com>
+Received: from laptop-priya.example.com ([10.20.4.30]) by mx.example.com with ESMTPS id lab0001; Fri, 11 Dec 2026 09:30:04 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of priya.raman@example.com designates 10.20.1.5 as permitted sender) smtp.mailfrom=example.com; dkim=fail header.d=example.com header.s=lab2026; dmarc=pass (p=REJECT) header.from=example.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=example.com;
+ i=@example.com; q=dns/txt; s=lab2026; t=1797309735; h=from : to :
+ subject : date; bh=0T4bfxz4QBHzqO/HTJBT38mpNt1AMhPZsliuak1TJf0=;
+ b=qfvGVAeZwwy+07sThxeWZ5nMbc0P3bGnn93OQKcsnrLfGns48A1NihLbLnzRP3XUp1kyV
+ CJO7LfcPcRUUzZ+xnPCYnVUZ9zTEosBRKLQIV4omf7RRyhvXAvHFGWoXIXvqp7M/amqEMpS
+ pBAck2I2cwhVyE/1gJH81FNHxAPxtvPF76rNn/vA3gRkm94wK6B5BymK7z/1YiOHkuLCtka
+ POezkkEHuEmGUvNkB1ZYBzQaiM/PQyLb+xrSHcXlypn8VSBeVKA60UPrNlWKJ6/MmTNLjGZ
+ /6YFyQlHKVAYa7yaNbHDwHINjdEjXKRBdK6KOfHjC1LkjtEtizfg44vzBIvw==
+From: Priya Raman <priya.raman@example.com>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Q4 vendor payment confirmation
+Date: Fri, 11 Dec 2026 09:30:00 +0000
+Message-ID: <dkimdemo-1@mail.example.com>
+X-Synthetic-Sample: true; DKIM demo, self-signed with a throwaway key
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jordan,
+
+Confirming the Q4 vendor payment of $4,200 to Bluepeak Logistics. Our bank de=
+tails have changed. Send the payment to the new account below.
+
+Priya
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message.]

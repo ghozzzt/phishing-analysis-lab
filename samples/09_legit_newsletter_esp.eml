@@ -1,0 +1,53 @@
+Return-Path: <bounce-4411@mailer.esp-mail.test>
+Received: from mx-in.esp-mail.test ([203.0.113.10]) by mx.example.com with
+ ESMTPS id lab0002; Thu, 10 Dec 2026 13:00:04 -0500
+Received: from mta12.esp-mail.test ([203.0.113.9]) by mx-in.esp-mail.test with
+ ESMTPS id lab0001; Thu, 10 Dec 2026 18:00:00 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of
+ bounce-4411@mailer.esp-mail.test designates 203.0.113.10 as permitted sender)
+ smtp.mailfrom=mailer.esp-mail.test; dkim=pass header.d=shopbright.test
+ header.s=s2026; dmarc=pass (p=QUARANTINE) header.from=shopbright.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=shopbright.test;
+ s=s2026; h=from:to:subject:date; bh=U1lOVEhFVElDLVNBTVBMRS1ISUdI;
+ b=U1lOVEhFVElDLVNBTVBMRS1TSUc=
+From: "ShopBright" <news@shopbright.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Winter sale starts Friday: 20% off for subscribers
+Date: Thu, 10 Dec 2026 13:00:00 +0000
+Message-ID: <4411.2026@mailer.esp-mail.test>
+List-Unsubscribe:
+ <https://mailer.esp-mail.test/u/4411>, <mailto:unsubscribe@shopbright.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Our winter sale starts Friday and ends Sunday. Subscribers get 20% off.
+
+Browse the sale: https://shopbright.test/winter
+Unsubscribe: https://mailer.esp-mail.test/u/4411
+
+ShopBright
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello,</p><p>Our winter sale starts Friday and ends Sunday. Su=
+bscribers get 20% off.</p>
+<p><a href=3D"https://click.esp-mail.test/r/4411?to=3Dwinter">Browse the sale=
+</a></p>
+<p><a href=3D"https://mailer.esp-mail.test/u/4411">Unsubscribe</a></p><p><sma=
+ll>[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real=
+ person, company or site.]</small></p></body></html>
+
+--=_synthetic_sample_1--

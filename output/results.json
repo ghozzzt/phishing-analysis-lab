@@ -1,0 +1,809 @@
+[
+  {
+    "email": "01_phish_credential_harvest",
+    "score": 100,
+    "verdict": "phishing",
+    "raw_points": 173,
+    "findings": [
+      {
+        "rule": "AUTH_SPF_SOFTFAIL",
+        "points": 8,
+        "severity": "medium",
+        "title": "SPF result: softfail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DKIM_NONE",
+        "points": 5,
+        "severity": "low",
+        "title": "DKIM result: none",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DMARC_FAIL",
+        "points": 25,
+        "severity": "high",
+        "title": "DMARC result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "ID_DISPLAY_NAME_BRAND",
+        "points": 20,
+        "severity": "high",
+        "title": "Display name claims a brand the domain doesn't own",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ID_LOOKALIKE_SENDER",
+        "points": 30,
+        "severity": "high",
+        "title": "From domain imitates microsoft.com",
+        "attack": [
+          "T1583.001",
+          "T1656"
+        ]
+      },
+      {
+        "rule": "URL_DISPLAY_MISMATCH",
+        "points": 25,
+        "severity": "high",
+        "title": "Link text shows one site, the link goes to another",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "URL_LOOKALIKE",
+        "points": 28,
+        "severity": "high",
+        "title": "Link goes to a lookalike domain",
+        "attack": [
+          "T1566.002",
+          "T1204.001",
+          "T1583.001"
+        ]
+      },
+      {
+        "rule": "URL_HTTP_LOGIN",
+        "points": 6,
+        "severity": "low",
+        "title": "Login-style link without HTTPS",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 12,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "LANG_CREDENTIAL",
+        "points": 14,
+        "severity": "high",
+        "title": "Asks for credentials or account details",
+        "attack": [
+          "T1598.003"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "02_phish_invoice_html_attachment",
+    "score": 84,
+    "verdict": "phishing",
+    "raw_points": 84,
+    "findings": [
+      {
+        "rule": "ID_REPLYTO_MISMATCH",
+        "points": 12,
+        "severity": "medium",
+        "title": "Reply-To goes to a different domain",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ATT_DOUBLE_EXTENSION",
+        "points": 20,
+        "severity": "high",
+        "title": "Double file extension",
+        "attack": [
+          "T1566.001",
+          "T1204.002",
+          "T1036.007"
+        ]
+      },
+      {
+        "rule": "ATT_RISKY_EXTENSION",
+        "points": 12,
+        "severity": "medium",
+        "title": "Risky attachment type: .html",
+        "attack": [
+          "T1566.001",
+          "T1204.002",
+          "T1027.006"
+        ]
+      },
+      {
+        "rule": "ATT_HTML_LOGIN_FORM",
+        "points": 25,
+        "severity": "high",
+        "title": "HTML attachment contains a login form",
+        "attack": [
+          "T1566.001",
+          "T1027.006",
+          "T1598.003"
+        ]
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 4,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "LANG_CREDENTIAL",
+        "points": 6,
+        "severity": "high",
+        "title": "Asks for credentials or account details",
+        "attack": [
+          "T1598.003"
+        ]
+      },
+      {
+        "rule": "LANG_FINANCIAL",
+        "points": 12,
+        "severity": "medium",
+        "title": "Money or payment wording",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "LANG_LURE",
+        "points": 5,
+        "severity": "medium",
+        "title": "Lure wording (enable content, claim reward ...)",
+        "attack": [
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "RCV_LONG_DELAY",
+        "points": 3,
+        "severity": "low",
+        "title": "A hop took more than 6 hours",
+        "attack": []
+      },
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "03_phish_bec_ceo_fraud",
+    "score": 70,
+    "verdict": "phishing",
+    "raw_points": 70,
+    "findings": [
+      {
+        "rule": "ID_REPLYTO_MISMATCH",
+        "points": 12,
+        "severity": "medium",
+        "title": "Reply-To goes to a different domain",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ID_EXEC_IMPERSONATION",
+        "points": 22,
+        "severity": "high",
+        "title": "Display name matches an executive (CEO)",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ID_FREEMAIL_SENDER",
+        "points": 6,
+        "severity": "low",
+        "title": "Sender uses a free mail account",
+        "attack": [
+          "T1585.002"
+        ]
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 4,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "LANG_FINANCIAL",
+        "points": 12,
+        "severity": "medium",
+        "title": "Money or payment wording",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "LANG_SECRECY",
+        "points": 14,
+        "severity": "high",
+        "title": "Secrecy / availability pressure (BEC pattern)",
+        "attack": [
+          "T1656"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "04_phish_lookalike_domain",
+    "score": 89,
+    "verdict": "phishing",
+    "raw_points": 89,
+    "findings": [
+      {
+        "rule": "ID_LOOKALIKE_SENDER",
+        "points": 30,
+        "severity": "high",
+        "title": "From domain imitates example.com",
+        "attack": [
+          "T1583.001",
+          "T1656"
+        ]
+      },
+      {
+        "rule": "URL_DISPLAY_MISMATCH",
+        "points": 25,
+        "severity": "high",
+        "title": "Link text shows one site, the link goes to another",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "URL_LOOKALIKE",
+        "points": 28,
+        "severity": "high",
+        "title": "Link goes to a lookalike domain",
+        "attack": [
+          "T1566.002",
+          "T1204.001",
+          "T1583.001"
+        ]
+      },
+      {
+        "rule": "URL_HTTP_LOGIN",
+        "points": 6,
+        "severity": "low",
+        "title": "Login-style link without HTTPS",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "05_phish_invoice_macro_vendor_compromise",
+    "score": 33,
+    "verdict": "suspicious",
+    "raw_points": 33,
+    "findings": [
+      {
+        "rule": "ATT_RISKY_EXTENSION",
+        "points": 30,
+        "severity": "high",
+        "title": "Risky attachment type: .docm",
+        "attack": [
+          "T1566.001",
+          "T1204.002"
+        ]
+      },
+      {
+        "rule": "LANG_FINANCIAL",
+        "points": 8,
+        "severity": "medium",
+        "title": "Money or payment wording",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "LANG_LURE",
+        "points": 10,
+        "severity": "medium",
+        "title": "Lure wording (enable content, claim reward ...)",
+        "attack": [
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "06_phish_idn_homoglyph",
+    "score": 100,
+    "verdict": "phishing",
+    "raw_points": 157,
+    "findings": [
+      {
+        "rule": "AUTH_SPF_FAIL",
+        "points": 15,
+        "severity": "high",
+        "title": "SPF result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DKIM_NONE",
+        "points": 5,
+        "severity": "low",
+        "title": "DKIM result: none",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DMARC_FAIL",
+        "points": 25,
+        "severity": "high",
+        "title": "DMARC result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "ID_DISPLAY_NAME_BRAND",
+        "points": 20,
+        "severity": "high",
+        "title": "Display name claims a brand the domain doesn't own",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ID_LOOKALIKE_SENDER",
+        "points": 30,
+        "severity": "high",
+        "title": "From domain imitates apple.com",
+        "attack": [
+          "T1583.001",
+          "T1656"
+        ]
+      },
+      {
+        "rule": "URL_LOOKALIKE",
+        "points": 28,
+        "severity": "high",
+        "title": "Link goes to a lookalike domain",
+        "attack": [
+          "T1566.002",
+          "T1204.001",
+          "T1583.001"
+        ]
+      },
+      {
+        "rule": "URL_PUNYCODE",
+        "points": 12,
+        "severity": "medium",
+        "title": "Link host is internationalised (punycode)",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 8,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "LANG_CREDENTIAL",
+        "points": 14,
+        "severity": "high",
+        "title": "Asks for credentials or account details",
+        "attack": [
+          "T1598.003"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "07_phish_parcel_ip_shortener",
+    "score": 100,
+    "verdict": "phishing",
+    "raw_points": 174,
+    "findings": [
+      {
+        "rule": "AUTH_EXTRA_HEADER",
+        "points": 12,
+        "severity": "medium",
+        "title": "Extra Authentication-Results header from an unknown server",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_SPF_FAIL",
+        "points": 15,
+        "severity": "high",
+        "title": "SPF result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DKIM_NONE",
+        "points": 5,
+        "severity": "low",
+        "title": "DKIM result: none",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DMARC_FAIL",
+        "points": 25,
+        "severity": "high",
+        "title": "DMARC result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "ID_RETURNPATH_MISMATCH",
+        "points": 8,
+        "severity": "medium",
+        "title": "Return-Path differs from From",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "ID_MSGID_MISMATCH",
+        "points": 4,
+        "severity": "low",
+        "title": "Message-ID domain differs from From",
+        "attack": []
+      },
+      {
+        "rule": "ID_DISPLAY_NAME_BRAND",
+        "points": 20,
+        "severity": "high",
+        "title": "Display name claims a brand the domain doesn't own",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "ID_LOOKALIKE_SENDER",
+        "points": 30,
+        "severity": "high",
+        "title": "From domain imitates dhl.com",
+        "attack": [
+          "T1583.001",
+          "T1656"
+        ]
+      },
+      {
+        "rule": "URL_IP_LITERAL",
+        "points": 15,
+        "severity": "high",
+        "title": "Link uses a raw IP address instead of a domain",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "URL_USERINFO",
+        "points": 20,
+        "severity": "high",
+        "title": "Link hides its real host behind user@host",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "URL_SHORTENER",
+        "points": 8,
+        "severity": "medium",
+        "title": "Link uses a URL shortener",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "URL_TRACKING_PIXEL",
+        "points": 2,
+        "severity": "low",
+        "title": "Tracking pixel (1x1 image)",
+        "attack": []
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 4,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "RCV_TIME_ORDER",
+        "points": 6,
+        "severity": "medium",
+        "title": "Received timestamps go backwards",
+        "attack": [
+          "T1672"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "08_legit_internal_meeting",
+    "score": 0,
+    "verdict": "likely legit",
+    "raw_points": -20,
+    "findings": [
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      },
+      {
+        "rule": "OK_INTERNAL_SENDER",
+        "points": -5,
+        "severity": "good",
+        "title": "Authenticated sender on my own domain",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "09_legit_newsletter_esp",
+    "score": 0,
+    "verdict": "likely legit",
+    "raw_points": -17,
+    "findings": [
+      {
+        "rule": "ID_RETURNPATH_THIRDPARTY",
+        "points": 0,
+        "severity": "info",
+        "title": "Return-Path differs from From, but DKIM is aligned",
+        "attack": []
+      },
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      },
+      {
+        "rule": "OK_LIST_UNSUBSCRIBE",
+        "points": -2,
+        "severity": "good",
+        "title": "Has a List-Unsubscribe header",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "10_legit_receipt_pdf",
+    "score": 0,
+    "verdict": "likely legit",
+    "raw_points": -15,
+    "findings": [
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "11_borderline_promo_shortener",
+    "score": 43,
+    "verdict": "suspicious",
+    "raw_points": 43,
+    "findings": [
+      {
+        "rule": "AUTH_SPF_SOFTFAIL",
+        "points": 8,
+        "severity": "medium",
+        "title": "SPF result: softfail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DKIM_NONE",
+        "points": 5,
+        "severity": "low",
+        "title": "DKIM result: none",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "AUTH_DMARC_NONE",
+        "points": 8,
+        "severity": "low",
+        "title": "No DMARC result",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "URL_SHORTENER",
+        "points": 8,
+        "severity": "medium",
+        "title": "Link uses a URL shortener",
+        "attack": [
+          "T1566.002",
+          "T1204.001"
+        ]
+      },
+      {
+        "rule": "LANG_URGENCY",
+        "points": 4,
+        "severity": "medium",
+        "title": "Pressure / urgency wording",
+        "attack": []
+      },
+      {
+        "rule": "LANG_LURE",
+        "points": 10,
+        "severity": "medium",
+        "title": "Lure wording (enable content, claim reward ...)",
+        "attack": [
+          "T1204.001"
+        ]
+      }
+    ]
+  },
+  {
+    "email": "12_dkim_signed_ok",
+    "score": 0,
+    "verdict": "likely legit",
+    "raw_points": -20,
+    "findings": [
+      {
+        "rule": "OK_DMARC_ALIGNED",
+        "points": -10,
+        "severity": "good",
+        "title": "DMARC pass with aligned SPF or DKIM",
+        "attack": []
+      },
+      {
+        "rule": "OK_DKIM_ALIGNED",
+        "points": -5,
+        "severity": "good",
+        "title": "Aligned DKIM signature",
+        "attack": []
+      },
+      {
+        "rule": "OK_INTERNAL_SENDER",
+        "points": -5,
+        "severity": "good",
+        "title": "Authenticated sender on my own domain",
+        "attack": []
+      }
+    ]
+  },
+  {
+    "email": "13_dkim_body_tampered",
+    "score": 38,
+    "verdict": "suspicious",
+    "raw_points": 38,
+    "findings": [
+      {
+        "rule": "AUTH_DKIM_FAIL",
+        "points": 20,
+        "severity": "high",
+        "title": "DKIM result: fail",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "LANG_FINANCIAL",
+        "points": 8,
+        "severity": "medium",
+        "title": "Money or payment wording",
+        "attack": [
+          "T1656"
+        ]
+      },
+      {
+        "rule": "AUTH_DKIM_LOCAL_FAIL",
+        "points": 15,
+        "severity": "high",
+        "title": "My own DKIM re-check also fails",
+        "attack": [
+          "T1672"
+        ]
+      },
+      {
+        "rule": "OK_INTERNAL_SENDER",
+        "points": -5,
+        "severity": "good",
+        "title": "Authenticated sender on my own domain",
+        "attack": []
+      }
+    ]
+  }
+]

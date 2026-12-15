@@ -1,0 +1,57 @@
+Return-Path: <accounts@northgate-supplies.test>
+Received: from smtp1.northgate-supplies.test ([203.0.113.77]) by
+ mx.example.com with ESMTPS id lab0002; Fri, 04 Dec 2026 03:41:09 -0500
+Received: from mail.northgate-supplies.test ([203.0.113.77]) by
+ smtp1.northgate-supplies.test with ESMTPS id lab0001; Thu, 03 Dec 2026
+ 23:30:00 +0000
+Authentication-Results: mx.example.com; spf=pass (domain of
+ accounts@northgate-supplies.test designates 203.0.113.77 as permitted sender)
+ smtp.mailfrom=northgate-supplies.test; dkim=pass
+ header.d=northgate-supplies.test header.s=mail1; dmarc=pass (p=NONE)
+ header.from=northgate-supplies.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=northgate-supplies.test; s=mail1; h=from:to:subject:date;
+ bh=U1lOVEhFVElDLVNBTVBMRS1ISUdI; b=U1lOVEhFVElDLVNBTVBMRS1TSUc=
+From: "Accounts Receivable" <accounts@northgate-supplies.test>
+To: Jordan Lee <jordan.lee@example.com>
+Reply-To: payments.team@freemail.test
+Subject: Outstanding invoice INV-20481 - payment overdue
+Date: Fri, 04 Dec 2026 08:41:05 +0000
+Message-ID: <b77d01@northgate-supplies.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+Our records show invoice INV-20481 is overdue. Please open the attached invoi=
+ce and sign in to view the payment details. This is your final notice before =
+the account is sent to collections.
+
+Please reply to payments.team with the remittance.
+
+Accounts Receivable
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_INV-20481.pdf.html"
+MIME-Version: 1.0
+
+PCFET0NUWVBFIGh0bWw+CjxodG1sPjxib2R5Pgo8IS0tIFNZTlRIRVRJQyBTQU1QTEU6IGhhcm1s
+ZXNzIHBsYWNlaG9sZGVyLiBUaGUgZm9ybSBwb3N0cyB0byBhIHJlc2VydmVkIC50ZXN0IGFkZHJl
+c3MgdGhhdCBkb2VzIG5vdCBleGlzdC4gLS0+CjxoMz5TZWN1cmUgZG9jdW1lbnQgcG9ydGFsPC9o
+Mz4KPGZvcm0gYWN0aW9uPSJodHRwczovL2NvbGxlY3Qubm9ydGhnYXRlLXN1cHBsaWVzLnRlc3Qv
+cG9zdCIgbWV0aG9kPSJwb3N0Ij4KICBFbWFpbDogPGlucHV0IHR5cGU9InRleHQiIG5hbWU9InUi
+Pjxicj5QYXNzd29yZDogPGlucHV0IHR5cGU9InBhc3N3b3JkIiBuYW1lPSJwIj48YnI+CiAgPGlu
+cHV0IHR5cGU9InN1Ym1pdCIgdmFsdWU9IlNpZ24gaW4gdG8gdmlldyBpbnZvaWNlIj4KPC9mb3Jt
+Pgo8L2JvZHk+PC9odG1sPgo=
+
+--=_synthetic_sample_1--

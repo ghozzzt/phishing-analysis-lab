@@ -1,0 +1,36 @@
+type,indicator,source_email,verdict,risk_score,context
+domain,micros0ft-365[.]test,01_phish_credential_harvest,phishing,100,From domain
+email,security-noreply[@]micros0ft-365[.]test,01_phish_credential_harvest,phishing,100,From address
+url,hxxp://login[.]micros0ft-365[.]test/verify?user=jordan.lee%40example.com,01_phish_credential_harvest,phishing,100,link in body (text)
+domain,login[.]micros0ft-365[.]test,01_phish_credential_harvest,phishing,100,link host
+domain,northgate-supplies[.]test,02_phish_invoice_html_attachment,phishing,84,From domain
+email,accounts[@]northgate-supplies[.]test,02_phish_invoice_html_attachment,phishing,84,From address
+email,payments[.]team[@]freemail[.]test,02_phish_invoice_html_attachment,phishing,84,Reply-To address
+sha256,cf5995a48483da1c9366018060a103be151a4f0e7b1d3389797785a46fb380eb,02_phish_invoice_html_attachment,phishing,84,attachment Invoice_INV-20481.pdf.html
+filename,Invoice_INV-20481.pdf.html,02_phish_invoice_html_attachment,phishing,84,attachment name
+domain,mailbox-relay[.]test,03_phish_bec_ceo_fraud,phishing,70,Reply-To domain
+email,dana[.]whitfield[.]ceo[@]freemail[.]test,03_phish_bec_ceo_fraud,phishing,70,From address
+email,dwhitfield[.]office[@]mailbox-relay[.]test,03_phish_bec_ceo_fraud,phishing,70,Reply-To address
+domain,examp1e-hr[.]test,04_phish_lookalike_domain,phishing,89,From domain
+email,payroll[@]examp1e-hr[.]test,04_phish_lookalike_domain,phishing,89,From address
+url,hxxp://benefits[.]examp1e-hr[.]test/login,04_phish_lookalike_domain,phishing,89,link in body (text)
+domain,benefits[.]examp1e-hr[.]test,04_phish_lookalike_domain,phishing,89,link host
+domain,bluepeak-logistics[.]test,05_phish_invoice_macro_vendor_compromise,suspicious,33,From domain
+email,billing[@]bluepeak-logistics[.]test,05_phish_invoice_macro_vendor_compromise,suspicious,33,From address
+sha256,00be8d73e6d0ab8cd714a09db763abb4bd84cba9782b9c7f8f3f6f05b9f03abf,05_phish_invoice_macro_vendor_compromise,suspicious,33,attachment Remittance_Advice_Dec.docm
+filename,Remittance_Advice_Dec.docm,05_phish_invoice_macro_vendor_compromise,suspicious,33,attachment name
+domain,xn--pple-support-w9j[.]test,06_phish_idn_homoglyph,phishing,100,From domain
+email,noreply[@]xn--pple-support-w9j[.]test,06_phish_idn_homoglyph,phishing,100,From address
+url,hxxp://xn--pple-support-w9j[.]test/appleid/unlock,06_phish_idn_homoglyph,phishing,100,link in body (text)
+domain,dhl-parcel-notify[.]test,07_phish_parcel_ip_shortener,phishing,100,From domain
+domain,mailer-77[.]invalid,07_phish_parcel_ip_shortener,phishing,100,Return-Path domain
+email,tracking[@]dhl-parcel-notify[.]test,07_phish_parcel_ip_shortener,phishing,100,From address
+url,hxxp://203[.]0[.]113[.]45/track?id=88231,07_phish_parcel_ip_shortener,phishing,100,link in body (text)
+ip,203[.]0[.]113[.]45,07_phish_parcel_ip_shortener,phishing,100,link points at an IP
+url,hxxp://shrt[.]test/Xa91,07_phish_parcel_ip_shortener,phishing,100,link in body (text)
+ip,shrt[.]test,07_phish_parcel_ip_shortener,phishing,100,link points at an IP
+url,hxxp://express-track[.]test[@]203[.]0[.]113[.]45/help,07_phish_parcel_ip_shortener,phishing,100,link in body (text)
+url,hxxp://203[.]0[.]113[.]45/p.gif,07_phish_parcel_ip_shortener,phishing,100,link in body (html-img)
+domain,deals-mail[.]test,11_borderline_promo_shortener,suspicious,43,From domain
+email,promo[@]deals-mail[.]test,11_borderline_promo_shortener,suspicious,43,From address
+url,hxxp://shrt[.]test/R7q2,11_borderline_promo_shortener,suspicious,43,link in body (text)

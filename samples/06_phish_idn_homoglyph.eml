@@ -1,0 +1,46 @@
+Return-Path: <noreply@xn--pple-support-w9j.test>
+Received: from mail.xn--pple-support-w9j.test ([198.51.100.66]) by
+ mx.example.com with ESMTPS id lab0001; Thu, 10 Dec 2026 06:12:02 -0500
+Authentication-Results: mx.example.com; spf=fail (domain of
+ xn--pple-support-w9j.test does not designate 198.51.100.66 as permitted
+ sender) smtp.mailfrom=xn--pple-support-w9j.test; dkim=none (no signature);
+ dmarc=fail (p=NONE) header.from=xn--pple-support-w9j.test
+From: "Apple ID Support" <noreply@xn--pple-support-w9j.test>
+To: Jordan Lee <jordan.lee@example.com>
+Subject: Your Apple ID has been locked - verify your account
+Date: Thu, 10 Dec 2026 06:12:00 +0000
+Message-ID: <a1b2c3@xn--pple-support-w9j.test>
+X-Synthetic-Sample: true; generated for phishing-analysis-lab
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_synthetic_sample_1"
+
+--=_synthetic_sample_1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear customer,
+
+We detected unusual sign-in activity. Your Apple ID has been locked. Verify y=
+our identity immediately or your account will be disabled.
+
+http://xn--pple-support-w9j.test/appleid/unlock
+
+Apple Support
+
+[SYNTHETIC SAMPLE for a security-training lab. Not a real message. No real pe=
+rson, company or site.]
+
+--=_synthetic_sample_1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Dear customer,</p><p>We detected <b>unusual sign-in activity</=
+b>. Your Apple ID has been locked. Verify your identity immediately or your a=
+ccount will be disabled.</p>
+<p><a href=3D"http://xn--pple-support-w9j.test/appleid/unlock">Unlock my Appl=
+e ID</a></p><p>Apple Support</p><p><small>[SYNTHETIC SAMPLE for a security-tr=
+aining lab. Not a real message. No real person, company or site.]</small></p>=
+</body></html>
+
+--=_synthetic_sample_1--

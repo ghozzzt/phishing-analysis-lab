@@ -1,0 +1,8 @@
+# Needed for the core tool
+matplotlib>=3.8
+pytest>=8.0
+
+# Optional checks (the tool skips them if these are missing)
+dnspython>=2.4      # live SPF/DMARC lookups with --dns
+dkimpy>=1.1         # DKIM signature check
+cryptography>=42    # only used to make the throwaway DKIM demo key
